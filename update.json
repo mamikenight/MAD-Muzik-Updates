@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "packageName": "com.lmr.madmusic",
+  "versionCode": 270990,
+  "versionName": "V2.1.9.9.0",
+  "minSupportedVersionCode": 270990,
+  "force": false,
+  "apkUrl": "https://github.com/mamikenight/MAD-Muzik-Updates/releases/download/V2.1.9.9.0/MAD-Muzik-V2.1.9.9.0.apk",
+  "sha256": "4a1fc9d5943594fd141b2cd7e13b7e203eea1f34c5b66c351f2a5f63a3b145f6",
+  "releaseNotes": [
+    "MAD Müzik V2.1.9.9.0 sorunsuz sürüm",
+    "Yeni neumorphic arayüz ve MAD/Turuncu temalar",
+    "MAD Müzik Önerileri: çalma, indirme ve Müziklerim entegrasyonu",
+    "Hakkında bölümünde V2 1.9.9.0 versiyon bilgisi",
+    "Resmi iletişim: madmuzik.info@gmail.com",
+    "Çalma hızı ve uyku modu düzeltmeleri korundu"
+  ],
+  "publishedAt": "2026-12-29T00:00:00Z"
+}
