@@ -1,19 +1,19 @@
 {
   "enabled": true,
   "packageName": "com.lmr.madmusic",
-  "versionCode": 270990,
-  "versionName": "V2.1.9.9.0",
+  "versionCode": 270992,
+  "versionName": "V2.3.9.9.0",
   "minSupportedVersionCode": 270990,
   "force": false,
-  "apkUrl": "https://github.com/mamikenight/MAD-Muzik-Updates/releases/download/V2.1.9.9.0/MAD-Muzik-V2.1.9.9.0.apk",
-  "sha256": "4a1fc9d5943594fd141b2cd7e13b7e203eea1f34c5b66c351f2a5f63a3b145f6",
+  "apkUrl": "https://github.com/mamikenight/MAD-Muzik-Updates/releases/download/V2.3.9.9.0/MAD-Muzik-V2.3.9.9.0.apk",
+  "sha256": "44750adf31142f3915e5d56235881fc1a2a4dfa1fedf993a05946fade5bfd71b",
   "releaseNotes": [
-    "MAD Müzik V2.1.9.9.0 sorunsuz sürüm",
-    "Yeni neumorphic arayüz ve MAD/Turuncu temalar",
-    "MAD Müzik Önerileri: çalma, indirme ve Müziklerim entegrasyonu",
-    "Hakkında bölümünde V2 1.9.9.0 versiyon bilgisi",
-    "Resmi iletişim: madmuzik.info@gmail.com",
-    "Çalma hızı ve uyku modu düzeltmeleri korundu"
+    "MAD Müzik V2.3.9.9.0",
+    "'Yeni tasarımı dene' kutusu ve ayardaki karşılığı tamamen kaldırıldı",
+    "Uygulama ilk yüklendiğinde varsayılan olarak koyu tema ile açılır",
+    "Listelerim sayfasındaki MAD Müzik Önerileri satırına kral tacı simgesi eklendi",
+    "MAD Müzik Önerileri sayfasında Güncelle butonuna 3 saat bekleme süresi eklendi",
+    "Otomatik liste güncelleme 24 saatte bir çalışacak şekilde ayarlandı"
   ],
-  "publishedAt": "2026-12-29T00:00:00Z"
+  "publishedAt": "2026-12-29T18:30:00Z"
 }
