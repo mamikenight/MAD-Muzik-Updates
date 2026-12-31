@@ -1,19 +1,18 @@
 {
   "enabled": true,
   "packageName": "com.lmr.madmusic",
-  "versionCode": 270992,
-  "versionName": "V2.3.9.9.0",
+  "versionCode": 270994,
+  "versionName": "V2.3.9.9.2",
   "minSupportedVersionCode": 270990,
   "force": false,
-  "apkUrl": "https://github.com/mamikenight/MAD-Muzik-Updates/releases/download/V2.3.9.9.0/MAD-Muzik-V2.3.9.9.0.apk",
-  "sha256": "44750adf31142f3915e5d56235881fc1a2a4dfa1fedf993a05946fade5bfd71b",
+  "apkUrl": "https://github.com/mamikenight/MAD-Muzik-Updates/releases/download/V2.3.9.9.2/MAD-Muzik-V2.3.9.9.2.apk",
+  "sha256": "033e92dec6c51b956fdebf364f399ad230aacee18f759c93f45a2578254629ec",
   "releaseNotes": [
-    "MAD Müzik V2.3.9.9.0",
-    "'Yeni tasarımı dene' kutusu ve ayardaki karşılığı tamamen kaldırıldı",
-    "Uygulama ilk yüklendiğinde varsayılan olarak koyu tema ile açılır",
-    "Listelerim sayfasındaki MAD Müzik Önerileri satırına kral tacı simgesi eklendi",
-    "MAD Müzik Önerileri sayfasında Güncelle butonuna 3 saat bekleme süresi eklendi",
-    "Otomatik liste güncelleme 24 saatte bir çalışacak şekilde ayarlandı"
+    "MAD Müzik V2.3.9.9.2",
+    "MAD Öneriler sayfasında üçgen oynat butonu artık MAD sayfası gibi parçayı başlatıyor, duraklatıyor ve ilerlemeyi gösteriyor",
+    "MAD Öneriler sayfasında çalan parçanın kartı ve oynat butonu MAD sayfasıyla aynı şekilde vurgulanıyor",
+    "Cihazda bulunan/indirilmiş müziklerde indir butonu 'Aç' olarak görünüyor ve çevresinde kontur çiziliyor",
+    "İndirilmiş parçalar yerel dosyadan oynatılıyor"
   ],
-  "publishedAt": "2026-12-29T18:30:00Z"
+  "publishedAt": "2026-12-30T23:57:15Z"
 }
